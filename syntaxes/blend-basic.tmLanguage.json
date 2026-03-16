@@ -1,0 +1,24 @@
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "Blend Basic",
+	"scopeName": "source.blend.basic",
+	"patterns": [
+	  {
+		"name": "keyword.control.blend",
+		"match": "\\b(section|data-module|express-module|rn-module|react-module)\\b"
+	  },
+	  {
+		"name": "entity.name.section.blend",
+		"match": "\\b[a-zA-Z0-9_]+\\b(?=\\s*{)"
+	  },
+	  {
+		"name": "variable.parameter.module.blend",
+		"match": "\\b[a-zA-Z0-9_]+\\b(?=,|\\s)"
+	  },
+	  {
+		"match": "//.*",
+		"name": "comment.line.double-slash.myLanguage"
+	  }
+	]
+  }
+  

@@ -1,0 +1,177 @@
+{
+  "name": "mixit",
+  "displayName": "mixit",
+  "description": "mixit",
+  "version": "0.0.2",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.97.0"
+  },
+  "main": "./out/extension.js",
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "blend-basic",
+        "extensions": [
+          ".basic"
+        ],
+        "aliases": [
+          "Blend Basic"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "blend-rn-basic",
+        "extensions": [
+          ".rnbasic"
+        ],
+        "aliases": [
+          "Blend RN Basic"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "blend-data",
+        "extensions": [
+          ".data"
+        ],
+        "aliases": [
+          "Blend Data"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "blend-rn",
+        "extensions": [
+          ".rn"
+        ],
+        "aliases": [
+          "Blend RN"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "blend-express",
+        "extensions": [
+          ".express"
+        ],
+        "aliases": [
+          "Blend Express"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "blend-api",
+        "extensions": [
+          ".api"
+        ],
+        "aliases": [
+          "Blend Api"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "blend-mongo",
+        "extensions": [
+          ".mongo"
+        ],
+        "aliases": [
+          "Blend Mongo"
+        ],
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "blend-react",
+        "extensions": [
+          ".react"
+        ],
+        "aliases": [
+          "Blend React"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "blend-rn-basic",
+        "path": "./snippets/blend-rn.code-snippets"
+      },
+      {
+        "language": "blend-api",
+        "path": "./snippets/blend-rn-api.code-snippets"
+      },
+      {
+        "language": "blend-data",
+        "path": "./snippets/blend-rn-data.code-snippets"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "blend-basic",
+        "scopeName": "source.blend.basic",
+        "path": "./syntaxes/blend-basic.tmLanguage.json"
+      },
+        {
+        "language": "blend-rn-basic",
+        "scopeName": "source.blend.rnbasic",
+        "path": "./syntaxes/blend-rn-basic.tmLanguage.json"
+      },
+      {
+        "language": "blend-data",
+        "scopeName": "source.blend.data",
+        "path": "./syntaxes/blend-data.tmLanguage.json"
+      },
+      {
+        "language": "blend-rn",
+        "scopeName": "source.blend.rn",
+        "path": "./syntaxes/blend-rn.tmLanguage.json"
+      },
+      {
+        "language": "blend-express",
+        "scopeName": "source.blend.express",
+        "path": "./syntaxes/blend-express.tmLanguage.json"
+      },
+        {
+        "language": "blend-api",
+        "scopeName": "source.blend.api",
+        "path": "./syntaxes/blend-api.tmLanguage.json"
+      },
+      {
+        "language": "blend-mongo",
+        "scopeName": "source.blend.mongo",
+        "path": "./syntaxes/blend-mongo.tmLanguage.json"
+      },
+      {
+        "language": "blend-react",
+        "scopeName": "source.blend.react",
+        "path": "./syntaxes/blend-react.tmLanguage.json"
+      }
+      
+    ]
+  },
+  "activationEvents": [
+    "onLanguage:blend-basic",
+  "onLanguage:blend-data",
+  "onLanguage:blend-rn",
+  "onLanguage:blend-express",
+  "onLanguage:blend-mongo",
+  "onLanguage:blend-rn-basic",
+  "onLanguage:blend-api"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "package": "tsc&&vsce package",
+    "prepublish": "npm run build"
+  },
+  "dependencies": {
+    "antlr4ts": "^0.5.0-alpha.4"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.97.0",
+    "typescript": "^5.7.3"
+  }
+}

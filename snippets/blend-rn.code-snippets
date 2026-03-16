@@ -1,0 +1,39 @@
+{
+  "Layout Block": {
+    "prefix": "layout",
+    "body": [
+      "layout ${1:LayoutName} type(${3:Stack}) {",
+      "    page (${6:Screen})",
+      "}"
+    ],
+    "description": "Insert a layout block with a page inside"
+  },
+  "Api Module Block": {
+    "prefix": "api-module",
+    "body": [
+      "api-module ${1:ApiModuleName}"
+    ],
+    "description": "Insert an API module block"
+  },
+  "Data Module Block": {
+    "prefix": "data-module",
+    "body": [
+      "data-module ${1:DataModuleName}"
+    ],
+    "description": "Insert a data module block"
+  },
+  "Page Block": {
+    "prefix": "page",
+    "body": [
+      "page ${1:Page}(\"${2:login/sdsd}\") view(${3:Screen})"
+    ],
+    "description": "Insert a page block"
+  },
+  "Screen Declaration": {
+    "prefix": "screen",
+    "body": [
+      "screen ${1:Home} under \"${3:home}\""
+    ],
+    "description": "Insert a screen declaration under a layout"
+  }
+}

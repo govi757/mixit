@@ -1,0 +1,28 @@
+{
+  "Section": {
+    "prefix": "section",
+    "body": [
+      "section ${1:LayoutName} {",
+      "}"
+    ],
+    "description": "Insert a layout block with a page inside"
+  },
+  "Get Api": {
+    "prefix": "get-api",
+    "body": [
+      "api ${1:getApiName}(GET) \"/test\" {",
+      "input(${2:testInput: string})",
+      "}"
+    ],
+    "description": "Insert a layout block with a page inside"
+  },
+  "Post Api": {
+    "prefix": "post-api",
+    "body": [
+      "api ${1:postApiName}(POST) \"/test\" {",
+      "}"
+    ],
+    "description": "Insert a layout block with a page inside"
+  },
+  
+}

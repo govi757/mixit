@@ -1,0 +1,24 @@
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "Blend RN",
+	"scopeName": "source.blend.rn",
+	"patterns": [
+	  {
+		"name": "keyword.control.blend",
+		"match": "\\b(module|screen|layout|view|type|page|component|under)\\b"
+	  },
+	  {
+		"name": "entity.name.section.blend",
+		"match": "\\b[a-zA-Z0-9_]+\\b(?=\\s*{)"
+	  },
+	  {
+		"name": "variable.parameter.module.blend",
+		"match": "\\b[a-zA-Z0-9_]+\\b(?=,|\\s)"
+	  },
+	  {
+		"match": "//.*",
+		"name": "comment.line.double-slash.myLanguage"
+	  }
+	]
+  }
+  

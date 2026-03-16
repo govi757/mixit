@@ -1,0 +1,12 @@
+{
+  "Data": {
+    "prefix": "data",
+    "body": [
+      "data ${1:DataName} (",
+      "${2:DataName}: ${3:string},",
+      ")"
+    ],
+    "description": "Insert a layout block with a page inside"
+  }
+  
+}

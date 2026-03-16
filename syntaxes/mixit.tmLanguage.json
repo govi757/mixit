@@ -1,0 +1,42 @@
+{
+	"$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+	"name": "mixit",
+	"patterns": [
+		{
+		  "name": "keyword.control.blend",
+		  "match": "\\b(section|data-module|express-module|rn-module|react-module)\\b"
+		},
+		{
+		  "name": "entity.name.section.blend",
+		  "match": "\\b[a-zA-Z0-9_]+\\b(?=\\s*{)"
+		},
+		{
+		  "name": "variable.parameter.module.blend",
+		  "match": "\\b[a-zA-Z0-9_]+\\b(?=,|\\s)"
+		},
+		{
+		  "match": "//.*",
+		  "name": "comment.line.double-slash.myLanguage"
+		}
+	  ],
+	"repository": {
+		"keywords": {
+			"patterns": [{
+				"name": "keyword.control.mixit",
+				"match": "\\b(if|while|for|return)\\b"
+			}]
+		},
+		"strings": {
+			"name": "string.quoted.double.mixit",
+			"begin": "\"",
+			"end": "\"",
+			"patterns": [
+				{
+					"name": "constant.character.escape.mixit",
+					"match": "\\\\."
+				}
+			]
+		}
+	},
+	"scopeName": "source.basic"
+}
